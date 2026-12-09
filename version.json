@@ -1,7 +1,7 @@
 {
-  "version": "0.5.63",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.63/hchub-0.5.63.zip",
-  "notes": "Correções: o watcher não trava mais depois de reiniciar o Mac; o botão Testar conexão do Plate Blur volta a abrir o ajudante; e, se uma atualização ficar parada na fila, o HC Hub pergunta de novo antes de fechar o Premiere.",
+  "version": "0.5.64",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.64/hchub-0.5.64.zip",
+  "notes": "Novidade: o HCaptions transcreve a sequência com o Whisper na própria máquina (Transcrição HC) e monta a legenda; depois é revisar com IA e exportar o SRT. O modelo do Whisper (~1,6 GB) baixa na primeira transcrição.",
   "minPremiere": "25.6.0",
-  "publishedAt": "2026-11-25"
+  "publishedAt": "2026-12-09"
 }
