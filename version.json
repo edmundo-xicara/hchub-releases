@@ -1,7 +1,7 @@
 {
-  "version": "0.5.67",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.67/hchub-0.5.67.zip",
-  "notes": "HCaptions: novo botão Criar trilha de legenda no Premiere, com as correções aprovadas (descartadas e pendentes ficam com o texto original). O botão aparece também junto de Aprovar todos e Exportar SRT, depois da revisão. Ele usa a ponte HC e o ajudante CEP, instalados nesta atualização. Ao transcrever logo depois de abrir o Premiere, o painel espera a Transcrição HC ligar em vez de dar erro.",
+  "version": "0.5.68",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.68/hchub-0.5.68.zip",
+  "notes": "Corrige a transcrição do HCaptions no Windows, que dava \"open() got an unexpected keyword argument 'metadata_errors'\" (uma peça do Whisper mudou de versão). Continua tudo da 0.5.67: criar a trilha de legenda no Premiere com as correções aprovadas e espera da Transcrição HC ao abrir o Premiere.",
   "minPremiere": "25.6.0",
   "publishedAt": "2026-12-14"
 }
