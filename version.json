@@ -1,7 +1,7 @@
 {
-  "version": "0.5.65",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.65/hchub-0.5.65.zip",
-  "notes": "Novidades no HCaptions: escolha qual trilha de áudio transcrever; a língua falada é reconhecida sozinha; e a legenda pode ser traduzida para uma das 10 línguas mais faladas. Também corrige ajudantes que ficavam presos com a versão antiga depois de atualizar.",
+  "version": "0.5.66",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.66/hchub-0.5.66.zip",
+  "notes": "Corrige a Transcrição HC que não ligava em quem pulou direto para a 0.5.65: o Whisper agora é instalado nesta atualização (o modelo, de ~1,6 GB, baixa na primeira transcrição). As novidades do HCaptions da 0.5.65 continuam: escolher a trilha, língua reconhecida sozinha e tradução da legenda.",
   "minPremiere": "25.6.0",
   "publishedAt": "2026-12-14"
 }
