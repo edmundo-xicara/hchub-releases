@@ -1,7 +1,7 @@
 {
-  "version": "0.5.68",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.68/hchub-0.5.68.zip",
-  "notes": "Corrige a transcrição do HCaptions no Windows, que dava \"open() got an unexpected keyword argument 'metadata_errors'\" (uma peça do Whisper mudou de versão). Continua tudo da 0.5.67: criar a trilha de legenda no Premiere com as correções aprovadas e espera da Transcrição HC ao abrir o Premiere.",
+  "version": "0.5.69",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.69/hchub-0.5.69.zip",
+  "notes": "Novidade: o Claude no Premiere. Pelo Claude Desktop (conector HC Premiere, instalado uma vez pela aba Claude do HC Hub), o Claude lê e edita a sequência aberta e usa o Skip Silence, o HCaptions e o HC Review. O HCaptions revisa a legenda com o Claude quando a máquina tem a chave; sem ela, continua com o Ollama ou o Gemini.",
   "minPremiere": "25.6.0",
-  "publishedAt": "2026-12-14"
+  "publishedAt": "2026-12-15"
 }
