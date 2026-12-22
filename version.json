@@ -1,7 +1,7 @@
 {
-  "version": "0.5.69",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.69/hchub-0.5.69.zip",
-  "notes": "Novidade: o Claude no Premiere. Pelo Claude Desktop (conector HC Premiere, instalado uma vez pela aba Claude do HC Hub), o Claude lê e edita a sequência aberta e usa o Skip Silence, o HCaptions e o HC Review. O HCaptions revisa a legenda com o Claude quando a máquina tem a chave; sem ela, continua com o Ollama ou o Gemini.",
+  "version": "0.5.70",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.70/hchub-0.5.70.zip",
+  "notes": "No Windows, nada do HC Hub abre terminal: o instalador, a atualização e o CutPilot (que deixava uma janela aberta junto com o Premiere) rodam escondidos, e o Ctrl+Espaço continua abrindo a paleta. Correções: o Skip Silence não deixa mais um quadro do silêncio solto no fim; a ponte do Claude não cai mais no Windows; o Plate Blur, o Skip Silence e o Sound Pass não confundem mais o Mac com o Windows.",
   "minPremiere": "25.6.0",
-  "publishedAt": "2026-12-15"
+  "publishedAt": "2026-12-22"
 }
