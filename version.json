@@ -1,7 +1,7 @@
 {
-  "version": "0.5.70",
-  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.70/hchub-0.5.70.zip",
-  "notes": "No Windows, nada do HC Hub abre terminal: o instalador, a atualização e o CutPilot (que deixava uma janela aberta junto com o Premiere) rodam escondidos, e o Ctrl+Espaço continua abrindo a paleta. Correções: o Skip Silence não deixa mais um quadro do silêncio solto no fim; a ponte do Claude não cai mais no Windows; o Plate Blur, o Skip Silence e o Sound Pass não confundem mais o Mac com o Windows.",
+  "version": "0.5.71",
+  "downloadUrl": "https://github.com/edmundo-xicara/hchub-releases/releases/download/v0.5.71/hchub-0.5.71.zip",
+  "notes": "Conserta a 0.5.70 nos Macs: o instalador não conseguia religar os ajudantes ao atualizar. Traz também tudo da 0.5.70. No Windows, nada do HC Hub abre terminal: o instalador, a atualização e o CutPilot (que deixava uma janela aberta junto com o Premiere) rodam escondidos, e o Ctrl+Espaço continua abrindo a paleta. Correções: o Skip Silence não deixa mais um quadro do silêncio solto no fim; a ponte do Claude não cai mais no Windows; o Plate Blur, o Skip Silence e o Sound Pass não confundem mais o Mac com o Windows.",
   "minPremiere": "25.6.0",
-  "publishedAt": "2026-12-22"
+  "publishedAt": "2026-12-23"
 }
